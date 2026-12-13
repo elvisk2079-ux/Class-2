@@ -8,6 +8,40 @@
 .choice-img{width:114px;height:128px;object-fit:contain;border-radius:10px;display:block}
 .choice:has(.choice-img){padding:4px;min-width:120px;display:flex;align-items:center;justify-content:center}
 @media(max-width:540px){.question-img{width:105px;height:115px}.choice-img{width:88px;height:98px}.choice:has(.choice-img){min-width:100px}}
+
+/* Winter flip card: watercolor picture and a separate, readable word label.
+   Both are on the same rotating front face; no text overlays the image. */
+#cards .flipcard{height:420px;max-width:430px;margin-inline:auto}
+#cards .front{
+ display:grid;grid-template-rows:minmax(0,1fr) auto auto auto;
+ justify-items:center;align-items:center;gap:8px;
+ padding:13px 15px 14px;overflow:hidden;
+}
+#cards .picture{
+ align-self:stretch;display:flex;align-items:center;justify-content:center;
+ width:100%;height:auto;min-height:0;border:2px solid #d5e9f5;
+ border-radius:17px;background:#fff;overflow:hidden;
+ font-size:0;text-shadow:none;padding:5px;
+}
+#cards .picture .card-img{
+ display:block;width:100%;height:100%;max-width:100%;
+ object-fit:contain;object-position:center;background:#fff;
+ border-radius:11px;margin:0;
+}
+#cards .english{
+ display:block;width:100%;margin:0;padding:9px 10px;
+ background:#fff9e9;border:2px solid #e6d39e;border-radius:15px;
+ font-size:clamp(23px,5vw,34px);line-height:1.15;
+ text-align:center;overflow-wrap:break-word;
+}
+#cards .sound{padding:7px 18px;font-size:16px}
+#cards .small{font-size:12px}
+#cards .back{padding:24px}
+@media(max-width:550px){
+ #cards .flipcard{height:390px}
+ #cards .front{padding:10px;gap:7px}
+ #cards .english{font-size:clamp(22px,6vw,29px);padding:8px}
+}
 </style></head><body><main class="wrap">
 <a href="../../">← M&M English · All lessons</a>
 <header class="hero"><div class="eyebrow">English · Grade 2 · Lesson 1</div><h1>❄️ Winter Words</h1><p>Learn 10 easy words. Look at the pictures, flip the cards and play!</p><div class="landscape" aria-hidden="true">🌲 ☃️ ❄️ 🧤 🏠</div><span class="badge">10 words</span><span class="badge">1 card at a time</span><span class="badge">9 simple games</span><span class="badge">📱 Scroll down</span></header>
